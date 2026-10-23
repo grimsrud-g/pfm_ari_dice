@@ -1,0 +1,8 @@
+name = "07_infomap_tm_labels_dice"
+action = "load" # review validated results; compute: use a new output_dir; check: inventory only
+metric = "dice"
+design = "same_method"
+dataset = "../datasets/discovery.toml"
+display = "../display.toml"
+output_dir = "../../results/discovery/07_infomap_tm_labels_dice"
+variants = ['infomap_filtered_tm_labels', 'infomap_unfiltered_tm_labels']

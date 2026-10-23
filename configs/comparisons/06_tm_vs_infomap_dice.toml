@@ -1,0 +1,9 @@
+name = "06_tm_vs_infomap_dice"
+action = "load" # review validated results; compute: use a new output_dir; check: inventory only
+metric = "dice"
+design = "cross_method"
+dataset = "../datasets/discovery.toml"
+display = "../display.toml"
+output_dir = "../../results/discovery/06_tm_vs_infomap_dice"
+variants = ['tm', 'infomap_filtered', 'infomap_unfiltered']
+reference = "tm"

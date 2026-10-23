@@ -1,0 +1,53 @@
+# All paths resolve relative to this file; environment variables are expanded.
+subjects = ["s03", "s10", "s19", "s29", "s43"]
+conditions = ["rest", "task"]
+space = "fsLR-32k"
+surface_vertices = 32492
+crosswalk = "../network_matching.csv"
+
+[[maps]]
+id = "tm"
+method = "TM"
+label = "Template Matching"
+root = "$OAK/users/grimsrud/projects/pfm_compare/analysis/temp_match_results/april_2026_fmriprep_xcpd"
+pattern = "sub-{subject}/task-{condition}/sub-{subject}/ses-concatenated/func/sub-{subject}_ses-concatenated_task-{condition}_ReproTM_template-ABCC2026-a3-9to16_refine-SCAN_minsize-30.dlabel.nii"
+# Preserve the historical same-method Dice definition, including unlabelled4.
+dice_exclude = [0]
+ari_exclude = [0, 4, 6, 17]
+
+[[maps]]
+id = "infomap_filtered"
+method = "Infomap"
+label = "Infomap filtered + dilated"
+root = "$OAK/users/grimsrud/projects/pfm_compare/analysis/pypfm_xcpd"
+pattern = "sub-{subject}/{condition}/discovery-100trials-seed42-blas/postprocess/area50mm2-dil50mm/sub-{subject}_task-{condition}_desc-spatialfiltered+dilated50mm_networks.dlabel.nii"
+dice_exclude = [0]
+ari_exclude = [0]
+
+[[maps]]
+id = "infomap_unfiltered"
+method = "Infomap"
+label = "Infomap unfiltered network labels"
+root = "$OAK/users/grimsrud/projects/pfm_compare/analysis/pypfm_xcpd"
+pattern = "sub-{subject}/{condition}/discovery-100trials-seed42-blas/postprocess/area50mm2-dil50mm/sub-{subject}_task-{condition}_desc-infomap_networks.dlabel.nii"
+dice_exclude = [0]
+ari_exclude = [0]
+
+# Infomap communities labeled with TM templates (TM network IDs/names; 0 = Unassigned).
+[[maps]]
+id = "infomap_filtered_tm_labels"
+method = "InfomapTM"
+label = "Infomap filtered + dilated, TM labels"
+root = "$OAK/users/grimsrud/projects/pfm_compare/analysis/pypfm_xcpd_tmlabels"
+pattern = "sub-{subject}/{condition}/discovery-100trials-seed42-blas/area50mm2-dil50mm/sub-{subject}_task-{condition}_desc-spatialfiltered+dilated50mm_tmnetworks.dlabel.nii"
+dice_exclude = [0]
+ari_exclude = [0]
+
+[[maps]]
+id = "infomap_unfiltered_tm_labels"
+method = "InfomapTM"
+label = "Infomap unfiltered, TM labels"
+root = "$OAK/users/grimsrud/projects/pfm_compare/analysis/pypfm_xcpd_tmlabels"
+pattern = "sub-{subject}/{condition}/discovery-100trials-seed42-blas/area50mm2-dil50mm/sub-{subject}_task-{condition}_desc-infomap_tmnetworks.dlabel.nii"
+dice_exclude = [0]
+ari_exclude = [0]

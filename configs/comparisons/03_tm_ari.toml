@@ -1,0 +1,8 @@
+name = "03_tm_ari"
+action = "load" # review validated results; compute: use a new output_dir; check: inventory only
+metric = "ari"
+design = "same_method"
+dataset = "../datasets/discovery.toml"
+display = "../display.toml"
+output_dir = "../../results/discovery/03_tm_ari"
+variants = ['tm']

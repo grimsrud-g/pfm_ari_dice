@@ -1,0 +1,53 @@
+dpi = 150
+cmap = "Blues"
+ari_min = -0.5
+within_color = "#2196F3"
+between_color = "#FF5722"
+# Matrices are ordered by subject and condition, never clustered or imputed.
+network_order = ["Visual_net", "Sensorimotor_Dorsal_net", "Sensorimotor_Lateral_net", "Auditory_net", "Dorsal_Attention_net", "Ventral_Attention_net", "Salience_net", "Frontoparietal_net", "Default_Mode_net", "Parietal_Memory_net", "Parietal_Occipital_net", "Medial_Temporal_Lobe_net", "Temporal_Pole_net", "Somato-Cognitive-Action_net", "Action-Mode_net", "unlabelled4"]
+
+[short_names]
+Visual_net = "Visual"
+Sensorimotor_Dorsal_net = "SM Dorsal"
+Sensorimotor_Lateral_net = "SM Lateral"
+Auditory_net = "Auditory"
+Dorsal_Attention_net = "Dorsal Attention"
+Ventral_Attention_net = "Ventral Attention"
+Salience_net = "Salience"
+Frontoparietal_net = "Frontoparietal"
+Default_Mode_net = "Default Mode"
+Parietal_Memory_net = "Parietal Memory"
+Parietal_Occipital_net = "Parietal Occipital"
+Medial_Temporal_Lobe_net = "MTL"
+Temporal_Pole_net = "Temporal Pole"
+"Somato-Cognitive-Action_net" = "SCAN"
+"Action-Mode_net" = "Action Mode"
+
+# Infomap native networks and shared classes; full identities stay in the CSVs.
+Default_Parietal = "Default Par."
+Default_Anterolateral = "Default Ant.-Lat."
+Default_Dorsolateral = "Default Dors.-Lat."
+Default_Retrosplenial = "Default Retro."
+Visual_Lateral = "Visual Lat."
+"Visual_Dorsal/VentralStream" = "Visual D/V"
+Visual_V5 = "Visual V5"
+Visual_V1 = "Visual V1"
+DorsalAttention = "DAN"
+"Premotor/DorsalAttentionII" = "Premotor/DAN II"
+"CinguloOpercular/Action-mode" = "CO/AM"
+MedialParietal = "Medial Par."
+Somatomotor_Hand = "SM Hand"
+Somatomotor_Face = "SM Face"
+Somatomotor_Foot = "SM Foot"
+SomatoCognitiveAction = "SCAN"
+Dorsal_Attention = "DAN"
+"Ventral_Attention/Language" = "VAN/Language"
+"Action-Mode/Cingulo-Opercular" = "AM/CO"
+"Parietal_Memory/Medial_Parietal" = "PM/Medial Par."
+
+[variant_names]
+tm = "TM"
+infomap_filtered = "Infomap (filtered + dilated)"
+infomap_unfiltered = "Infomap (unfiltered)"
+infomap_filtered_tm_labels = "Infomap (filtered + dilated, TM labels)"
+infomap_unfiltered_tm_labels = "Infomap (unfiltered, TM labels)"

@@ -1,0 +1,9 @@
+name = "09_tm_vs_infomap_tm_labels_ari"
+action = "load" # review validated results; compute: use a new output_dir; check: inventory only
+metric = "ari"
+design = "cross_method"
+dataset = "../datasets/discovery.toml"
+display = "../display.toml"
+output_dir = "../../results/discovery/09_tm_vs_infomap_tm_labels_ari"
+variants = ['tm', 'infomap_filtered_tm_labels', 'infomap_unfiltered_tm_labels']
+reference = "tm"
